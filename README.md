@@ -157,35 +157,26 @@ const abidzarProfile = {
 
 <div align="center">
   <div align="center">
-  <p align="center" style="display: flex; justify-content: center; align-items: flex-start; gap: 12px; margin: 0; padding: 0;">
-    <a href="https://open.spotify.com/user/31syxwnrvuff6jujdk7xwn6gdawm" target="_blank" rel="noopener noreferrer">
-      <img 
-        src="https://spotify-github-stats.vercel.app/api/recent?user=Bizr86&theme=synthwave&border=true" 
-        alt="Recently Played on Spotify" 
-        width="420" 
-        style="width: 420px; max-width: 100%; display: block;" 
-      />
-    </a>
-    <a href="https://www.last.fm/user/Bizr86/library/albums" target="_blank" rel="noopener noreferrer">
-      <img 
-        src="https://spotify-github-stats.vercel.app/api/top-albums?user=Bizr86&theme=synthwave&border=true" 
-        alt="Top Albums" 
-        width="256" 
-        style="width: 256px; max-width: 100%; display: block;" 
-      />
-    </a>
-  </p>
+  <table border="0" style="border: none;">
+  <tr>
+    <td width="50%" align="center" valign="top" style="border: none;">
+      <a href="https://listenbrainz.org/user/kaizer86/" target="_blank" rel="noopener noreferrer">
+        <img src="https://spotify-github-stats.vercel.app/api/recent?user=kaizer86&theme=synthwave&border=true&source=listenbrainz" alt="Recently Played" width="100%" style="max-width: 420px;" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top" style="border: none;">
+      <a href="https://listenbrainz.org/user/kaizer86/stats/" target="_blank" rel="noopener noreferrer">
+        <img src="https://spotify-github-stats.vercel.app/api/top-albums?user=kaizer86&theme=synthwave&border=true&source=listenbrainz" alt="Top Albums" width="100%" style="max-width: 256px;" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-  <p align="center" style="margin-top: 12px; margin-bottom: 0; padding: 0;">
-    <a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer">
-      <img 
-        src="https://spotify-github-stats.vercel.app/api/now-playing?user=Bizr86&theme=synthwave&border=true" 
-        alt="Now Playing" 
-        width="688" 
-        style="width: 688px; max-width: 100%; display: block;" 
-      />
-    </a>
-  </p>
+<div align="center">
+  <a href="https://listenbrainz.org/user/kaizer86/stats/" target="_blank" rel="noopener noreferrer">
+    <img src="https://spotify-github-stats.vercel.app/api/top-artists?user=kaizer86&theme=synthwave&border=true&source=listenbrainz" alt="Top Artists" width="100%" style="max-width: 688px;" />
+  </a>
+</div>
 </div>
 </div>
 
