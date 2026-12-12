@@ -156,28 +156,21 @@ const abidzarProfile = {
 <br>
 
 <div align="center">
-  <div align="center">
-  <table border="0" style="border: none;">
-  <tr>
-    <td width="50%" align="center" valign="top" style="border: none;">
-      <a href="https://listenbrainz.org/user/kaizer86/" target="_blank" rel="noopener noreferrer">
-        <img src="https://spotify-github-stats.vercel.app/api/recent?user=kaizer86&theme=synthwave&border=true&source=listenbrainz" alt="Recently Played" width="100%" style="max-width: 420px;" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top" style="border: none;">
-      <a href="https://listenbrainz.org/user/kaizer86/stats/" target="_blank" rel="noopener noreferrer">
-        <img src="https://spotify-github-stats.vercel.app/api/top-albums?user=kaizer86&theme=synthwave&border=true&source=listenbrainz" alt="Top Albums" width="100%" style="max-width: 256px;" />
-      </a>
-    </td>
-  </tr>
-</table>
+  <p align="center">
+    <a href="https://listenbrainz.org/user/kaizer86/" target="_blank" rel="noopener noreferrer">
+      <img src="https://spotify-github-stats.vercel.app/api/recent?user=kaizer86&theme=synthwave&border=true&source=listenbrainz" alt="Recently Played" width="424" />
+    </a>
+    &nbsp;
+    <a href="https://listenbrainz.org/user/kaizer86/stats/" target="_blank" rel="noopener noreferrer">
+      <img src="https://spotify-github-stats.vercel.app/api/top-albums?user=kaizer86&theme=synthwave&border=true&source=listenbrainz" alt="Top Albums" width="256" />
+    </a>
+  </p>
 
-<div align="center">
-  <a href="https://listenbrainz.org/user/kaizer86/stats/" target="_blank" rel="noopener noreferrer">
-    <img src="https://spotify-github-stats.vercel.app/api/top-artists?user=kaizer86&theme=synthwave&border=true&source=listenbrainz" alt="Top Artists" width="100%" style="max-width: 688px;" />
-  </a>
-</div>
-</div>
+  <p align="center">
+    <a href="https://listenbrainz.org/user/kaizer86/stats/" target="_blank" rel="noopener noreferrer">
+      <img src="https://spotify-github-stats.vercel.app/api/top-artists?user=kaizer86&theme=synthwave&border=true&source=listenbrainz" alt="Top Artists" width="688" />
+    </a>
+  </p>
 </div>
 
 ---
