@@ -140,7 +140,7 @@ const abidzarProfile = {
 
 - [x] **Foundations:** Python for Data Science, Linear Algebra, and Calculus `(100%)`
 - [x] **Machine Learning:** Regression, Clustering, and Scikit-Learn `(100%)`
-- [x] **Hardware Integration:** AI models with Robotics & Arduino `(20%)`
+- [ ] **Hardware Integration:** AI models with Robotics & Arduino
 - [x] **Deep Learning:** Neural Networks, CNNs with TensorFlow & PyTorch `(100%)`
 - [x] **Computer Vision:** Advanced Image Processing with OpenCV `(65%)`
 - [x] **Natural Language Processing (NLP):** LLM exploration `(70%)`
