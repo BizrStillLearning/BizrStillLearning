@@ -100,7 +100,7 @@ const abidzarProfile = {
 <div align="center">
   <p align="center">
     <a href="https://github.com/BizrStillLearning">
-      <img src="https://my-github-stats-umber-three.vercel.app/api/card/BizrStillLearning?theme=synthwave" alt="BizrStillLearning's GitHub Stats" />
+      <img src="https://my-github-stats-umber-three.vercel.app/api/card/BizrStillLearning?theme=synthwave&v=1" alt="BizrStillLearning's GitHub Stats" />
     </a>
   </p>
 
